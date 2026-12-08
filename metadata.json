@@ -1,0 +1,6 @@
+{
+  "name": "FolioDrive",
+  "description": "Privacy-first personal Google Drive file manager with rich in-browser previewer, drag-and-drop uploads, adaptive light/dark theme, and GitHub Pages deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
